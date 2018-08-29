@@ -1,4 +1,3 @@
-# OpenVRMetal
 OpenVRMetal is a collection of utility classes to make it easier to work with [OpenVR](https://github.com/ValveSoftware/openvr) + [Metal](https://developer.apple.com/metal/) on macOS. At of August 2018 Vive/SteamVR is the only officially supported combination of HMD/runtime supported on macOS.
 
 ## OpenVR as it relates to Metal
